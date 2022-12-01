@@ -2,25 +2,27 @@
 
 # [最终用户许可协议](https://github.com/eviluess/kontakt_library_register_oc/wiki/最终用户许可协议) | [End-User-License-Agreement](https://github.com/eviluess/kontakt_library_register_oc/wiki/End-User-License-Agreement)  | [ エンドユーザ使用許諾契約]( https://github.com/eviluess/kontakt_library_register_oc/wiki/エンドユーザ使用許諾契約)
 
-# 视频讲解 | Video Demo
+# 视频讲解 | Video Demo | 説明動画
 
 [Kontakt一键入库工具——容器的功能 | How to use the Container](https://www.bilibili.com/video/BV1r3411j7ET/)
 
 [Kontakt一键入库工具——主要使用方法 | Basic Usage Walkthrough](https://www.bilibili.com/video/BV1bi4y1f746/)
 
 
-# 更新历史 | History
+# 更新历史 | History | 更新履歴
 
 ## 2022.12.01 | v1.7.1
-支持多国语言 | Support multi-language
-适配高DPI显示器 | Support HI-DPI Monitors
 
-下载 | Downloads:
+支持多国语言 | Support multi-language | 多言語対応
+
+适配高DPI显示器 | Support HI-DPI Monitors | HI-DPIモニターに対応
+
+### 下载 | Downloads | ダウンロード:
 
 [GitHub](https://github.com/eviluess/kontakt_library_register_oc/raw/main/KontaktLibraryRegister-v1.7.1.7z)
 
 [百度网盘](https://pan.baidu.com/s/1wMvq8Ik2kkrH6p14YifdsQ?pwd=evil)
 
 
-## 2016.05.06 | v1.7.0
+## 2016.05.06 | v1.7.0 | Old Version, Discontinued | 過去のリリース（メンテナンス停止）
 主要功能完备，具体见(包括下载地址)：[豆瓣发布存档（2016）](https://github.com/eviluess/kontakt_library_register_oc/wiki/%E8%B1%86%E7%93%A3%E5%8F%91%E5%B8%83%E5%AD%98%E6%A1%A3%EF%BC%882016%EF%BC%89)
