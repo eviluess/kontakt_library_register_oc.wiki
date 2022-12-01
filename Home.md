@@ -4,9 +4,11 @@
 
 # 视频讲解 | Video Demo | 説明動画
 
-[Kontakt一键入库工具——容器的功能 | How to use the Container](https://www.bilibili.com/video/BV1r3411j7ET/)
+[Kontakt一键入库工具——效率效果演示 | Why you NEED this tool | このツールの効率を見よう](https://www.bilibili.com/video/BV1nv4y1o7Ra/)
 
-[Kontakt一键入库工具——主要使用方法 | Basic Usage Walkthrough](https://www.bilibili.com/video/BV1bi4y1f746/)
+[Kontakt一键入库工具——容器的功能 | How to use the Container | 容器の使い方](https://www.bilibili.com/video/BV1r3411j7ET/)
+
+[Kontakt一键入库工具——主要使用方法 | Basic Usage Walkthrough | 基本的な使い方](https://www.bilibili.com/video/BV1bi4y1f746/)
 
 
 # 更新历史 | History | 更新履歴
