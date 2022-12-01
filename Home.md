@@ -9,8 +9,16 @@
 
 # 更新历史 | History
 
-## 2022.11.28 | v1.7.2
+## 2022.12.01 | v1.7.1
 支持多国语言 | Support multi-language
+适配高DPI显示器 | Support HI-DPI Monitors
 
-## 2016.05.06 | 1.7.1
-主要功能完备，具体见：[豆瓣发布存档（2016）](https://github.com/eviluess/kontakt_library_register_oc/wiki/%E8%B1%86%E7%93%A3%E5%8F%91%E5%B8%83%E5%AD%98%E6%A1%A3%EF%BC%882016%EF%BC%89)
+下载 | Downloads:
+
+[GitHub](https://github.com/eviluess/kontakt_library_register_oc/raw/main/KontaktLibraryRegister-v1.7.1.7z)
+
+[百度网盘](https://pan.baidu.com/s/1wMvq8Ik2kkrH6p14YifdsQ?pwd=evil)
+
+
+## 2016.05.06 | v1.7.0
+主要功能完备，具体见(包括下载地址)：[豆瓣发布存档（2016）](https://github.com/eviluess/kontakt_library_register_oc/wiki/%E8%B1%86%E7%93%A3%E5%8F%91%E5%B8%83%E5%AD%98%E6%A1%A3%EF%BC%882016%EF%BC%89)
