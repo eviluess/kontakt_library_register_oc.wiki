@@ -1,11 +1,13 @@
 # Kontakt一键入库工具 | Kontakt Library Register with just One Click
 
+# [最终用户许可协议](https://github.com/eviluess/kontakt_library_register_oc/wiki/最终用户许可协议) | [End-User-License-Agreement](https://github.com/eviluess/kontakt_library_register_oc/wiki/End-User-License-Agreement)  | [ エンドユーザ使用許諾契約]( https://github.com/eviluess/kontakt_library_register_oc/wiki/エンドユーザ使用許諾契約)
 
 # 视频讲解 | Video Demo
 
 [Kontakt一键入库工具——容器的功能 | How to use the Container](https://www.bilibili.com/video/BV1r3411j7ET/)
 
 [Kontakt一键入库工具——主要使用方法 | Basic Usage Walkthrough](https://www.bilibili.com/video/BV1bi4y1f746/)
+
 
 # 更新历史 | History
 
