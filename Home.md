@@ -2,6 +2,9 @@
 
 # [最终用户许可协议](https://github.com/eviluess/kontakt_library_register_oc/wiki/最终用户许可协议) | [End-User-License-Agreement](https://github.com/eviluess/kontakt_library_register_oc/wiki/End-User-License-Agreement)  | [ エンドユーザ使用許諾契約]( https://github.com/eviluess/kontakt_library_register_oc/wiki/エンドユーザ使用許諾契約)
 
+![CSDN盗用后牟利的投诉正文](https://github.com/eviluess/kontakt_library_register_oc/raw/main/%E6%8A%95%E8%AF%89%E4%BF%A1%E6%81%AF.png)
+
+
 # 视频讲解 | Video Demo | 説明動画
 
 [Kontakt一键入库工具——效率效果演示 | Why you NEED this tool | このツールの効率を見よう](https://www.bilibili.com/video/BV1nv4y1o7Ra/)
