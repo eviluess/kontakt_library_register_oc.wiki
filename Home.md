@@ -2,6 +2,7 @@
 
 # [最终用户许可协议](https://github.com/eviluess/kontakt_library_register_oc/wiki/最终用户许可协议) | [End-User-License-Agreement](https://github.com/eviluess/kontakt_library_register_oc/wiki/End-User-License-Agreement)  | [ エンドユーザ使用許諾契約]( https://github.com/eviluess/kontakt_library_register_oc/wiki/エンドユーザ使用許諾契約)
 
+因为之前在CSDN发现被盗用而牟利，不得已加上这个协议，领略到了国人的无耻。具体参考：
 ![CSDN盗用后牟利的投诉正文](https://github.com/eviluess/kontakt_library_register_oc/raw/main/%E6%8A%95%E8%AF%89%E4%BF%A1%E6%81%AF.png)
 
 
