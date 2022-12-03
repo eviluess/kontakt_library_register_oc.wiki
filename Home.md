@@ -28,7 +28,7 @@
 
 [GitHub](https://github.com/eviluess/kontakt_library_register_oc/raw/main/KontaktLibraryRegister-v1.7.1.7z)
 
-[百度网盘](https://pan.baidu.com/s/1TpSvBHCsQ2JGBzv7sEUYdA?pwd=evil)
+[百度网盘](https://pan.baidu.com/s/1nOP-BnAM__6buqo45JnOoQ?pwd=evil)
 
 
 ## 2016.05.06 | v1.7.0 | Old Version, Discontinued | 過去のリリース（メンテナンス停止）
